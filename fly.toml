@@ -1,0 +1,1 @@
+app = "jet-dogfight-rooms"\nprimary_region = "sin"\n\n[http_service]\n  internal_port = 3000\n  force_https = true\n  auto_stop_machines = false\n  auto_start_machines = true\n  min_machines_running = 1\n\n[[vm]]\n  size = "shared-cpu-1x"\n  memory = "256mb"\n

@@ -1,0 +1,1 @@
+FROM node:20-alpine\nWORKDIR /app\nCOPY package.json server.js ./\nEXPOSE 3000\nCMD ["node","server.js"]\n
